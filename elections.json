@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:45:59Z",
+  "generated_at": "2026-11-30T05:20:44Z",
   "current_month": "2026-11",
   "months": {
     "2026-10": [
@@ -409,42 +409,6 @@
       },
       {
         "date": "2026-11-03",
-        "country": "Virgin Islands, U.S.",
-        "type": "U.S. Virgin Islands Legislature",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5215/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5215/"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-03",
-        "country": "Northern Mariana Islands",
-        "type": "Northern Mariana Islands Senate",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5104/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5104/"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-03",
         "country": "Latvia",
         "type": "Parliament",
         "status": "Held",
@@ -714,6 +678,24 @@
         ]
       },
       {
+        "date": "2026-11-20",
+        "country": "United States",
+        "type": "Northern Mariana Islands Attorney General (2nd round) Governor (2nd round)",
+        "status": "Held",
+        "source_names": [
+          "Wikipedia"
+        ],
+        "links": [
+          "https://en.wikipedia.org/wiki/Elections_in_the_United_States"
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "link": "https://en.wikipedia.org/wiki/Elections_in_the_United_States"
+          }
+        ]
+      },
+      {
         "date": "2026-11-22",
         "country": "Lithuania",
         "type": "Northern Nalšia, Seimas by-election (2nd round) Poland , Senate Constituency no. 20 by-election Philippines, Naga, Camarines Sur , city conversion",
@@ -728,6 +710,24 @@
           {
             "name": "Wikipedia",
             "link": "https://en.wikipedia.org/wiki/Elections_in_Lithuania"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-28",
+        "country": "Palestinian Territories",
+        "type": "Palestinian Legislative Council",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5201/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5201/"
           }
         ]
       },
@@ -751,24 +751,6 @@
       },
       {
         "date": "2026-11-29",
-        "country": "Switzerland",
-        "type": "Referendum",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5097/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5097/"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-29",
         "country": "Spain",
         "type": "Spanish Senate",
         "status": "Held",
@@ -782,6 +764,24 @@
           {
             "name": "ElectionGuide",
             "link": "https://www.electionguide.org/elections/id/5255/"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "country": "Switzerland",
+        "type": "Referendum",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5097/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5097/"
           }
         ]
       },
@@ -807,7 +807,7 @@
         "date": "2026-11-30",
         "country": "Grenada",
         "type": "House of Representatives",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "IPU"
         ],
@@ -838,6 +838,24 @@
           {
             "name": "IPU",
             "link": "https://data.ipu.org/parliament/BA/BA-LC01/elections/elections"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "country": "United States",
+        "type": "Georgia , 151st House of Representatives district (2nd round) Mississippi 70th House of Representatives district , special election (2nd round) 77th House of Representatives district, special election (2nd round)",
+        "status": "Upcoming",
+        "source_names": [
+          "Wikipedia"
+        ],
+        "links": [
+          "https://en.wikipedia.org/wiki/Elections_in_the_United_States"
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "link": "https://en.wikipedia.org/wiki/Elections_in_the_United_States"
           }
         ]
       },
@@ -916,7 +934,7 @@
       {
         "date": "2026-12-12",
         "country": "Malaysia",
-        "type": "Sarawak , State Legislative Assembly United States , Louisiana , general elections (2nd round) Louisiana's 5th congressional district , general election (2nd round) Louisiana's 6th congressional district , general election (2nd round) Shreveport , Mayor (2nd round)",
+        "type": "Sarawak , State Legislative Assembly United States , Louisiana , general elections (2nd round) 14th Senate district , special election Louisiana's 5th congressional district , general election (2nd round) Louisiana's 6th congressional district , general election (2nd round) Shreveport , Mayor (2nd round)",
         "status": "Upcoming",
         "source_names": [
           "Wikipedia"
@@ -1000,6 +1018,24 @@
           {
             "name": "A-WEB",
             "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "country": "United States,",
+        "type": "Mississippi , 34th Senate district , special election",
+        "status": "Upcoming",
+        "source_names": [
+          "Wikipedia"
+        ],
+        "links": [
+          "https://en.wikipedia.org/wiki/Elections_in_the_United_States"
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "link": "https://en.wikipedia.org/wiki/Elections_in_the_United_States"
           }
         ]
       },
