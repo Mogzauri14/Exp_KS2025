@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:14:43Z",
+  "generated_at": "2026-12-02T19:20:52Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -816,6 +816,42 @@
         ]
       },
       {
+        "date": "2026-12-23",
+        "country": "Spain",
+        "type": "Congress of Deputies",
+        "status": "Upcoming",
+        "source_names": [
+          "IPU"
+        ],
+        "links": [
+          "https://data.ipu.org/parliament/ES/ES-LC01/elections/elections"
+        ],
+        "sources": [
+          {
+            "name": "IPU",
+            "link": "https://data.ipu.org/parliament/ES/ES-LC01/elections/elections"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "country": "Spain",
+        "type": "Senate",
+        "status": "Upcoming",
+        "source_names": [
+          "IPU"
+        ],
+        "links": [
+          "https://data.ipu.org/parliament/ES/ES-UC01/elections/elections"
+        ],
+        "sources": [
+          {
+            "name": "IPU",
+            "link": "https://data.ipu.org/parliament/ES/ES-UC01/elections/elections"
+          }
+        ]
+      },
+      {
         "date": "2026-12-24",
         "country": "Fiji",
         "type": "Fijian Parliament",
@@ -910,36 +946,18 @@
       {
         "date": "2027-01-16",
         "country": "Nigeria",
-        "type": "Nigerian House of Representatives",
+        "type": "Nigerian Senate",
         "status": "Upcoming",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5202/"
+          "https://www.electionguide.org/elections/id/5203/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5202/"
-          }
-        ]
-      },
-      {
-        "date": "2027-01-16",
-        "country": "Nigeria",
-        "type": "Nigerien Presidency",
-        "status": "Upcoming",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5204/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5204/"
+            "link": "https://www.electionguide.org/elections/id/5203/"
           }
         ]
       },
