@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:11:42Z",
+  "generated_at": "2026-12-05T05:22:44Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -420,7 +420,7 @@
       {
         "date": "2026-11-29",
         "country": "Moldova",
-        "type": "Gagauzia , general election (2nd round)",
+        "type": "Gagauzia , general election (2nd round) Ecuador , local elections [ es ]",
         "status": "Held",
         "source_names": [
           "Wikipedia"
@@ -639,7 +639,7 @@
         "date": "2026-12-05",
         "country": "Gambia, The",
         "type": "Gambian Presidency",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "ElectionGuide"
         ],
@@ -657,7 +657,7 @@
         "date": "2026-12-05",
         "country": "Gambia",
         "type": "2026  Presidential Election",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "A-WEB"
         ],
