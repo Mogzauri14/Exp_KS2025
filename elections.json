@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:22:44Z",
+  "generated_at": "2026-12-06T04:58:55Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -654,28 +654,10 @@
         ]
       },
       {
-        "date": "2026-12-05",
-        "country": "Gambia",
-        "type": "2026  Presidential Election",
-        "status": "Held",
-        "source_names": [
-          "A-WEB"
-        ],
-        "links": [
-          "https://thepoint.gm/africa/gambia/headlines/2026-presidential-election-set-for-dec-5-iec-chairman"
-        ],
-        "sources": [
-          {
-            "name": "A-WEB",
-            "link": "https://thepoint.gm/africa/gambia/headlines/2026-presidential-election-set-for-dec-5-iec-chairman"
-          }
-        ]
-      },
-      {
         "date": "2026-12-06",
         "country": "Northern Cyprus",
         "type": "Northern Cypriot Assembly of the Republic",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "ElectionGuide"
         ],
