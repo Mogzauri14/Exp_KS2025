@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:58:55Z",
+  "generated_at": "2026-12-07T05:23:09Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -72,24 +72,6 @@
           {
             "name": "Wikipedia",
             "link": "https://en.wikipedia.org/wiki/Elections_in_South_Africa"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-05",
-        "country": "Grenada",
-        "type": "Grenadian House of Representatives",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5260/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5260/"
           }
         ]
       },
@@ -383,24 +365,6 @@
       },
       {
         "date": "2026-11-29",
-        "country": "Spain",
-        "type": "Spanish Congress of Deputies",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5256/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5256/"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-29",
         "country": "Switzerland",
         "type": "Referendum",
         "status": "Held",
@@ -414,6 +378,24 @@
           {
             "name": "ElectionGuide",
             "link": "https://www.electionguide.org/elections/id/5097/"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "country": "Spain",
+        "type": "Spanish Senate",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5255/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5255/"
           }
         ]
       },
@@ -675,7 +657,7 @@
         "date": "2026-12-07",
         "country": "Canada",
         "type": "Saint-Hyacinthe—Bagot—Acton : federal by-election Scarborough North : federal by-election Rosemont—La Petite-Patrie : federal by-election Laurier—Sainte-Marie : federal by-election Yorkton—Melville : federal by-election Brantford—Brant South : federal by-election",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "Wikipedia"
         ],
@@ -928,18 +910,18 @@
       {
         "date": "2027-01-16",
         "country": "Nigeria",
-        "type": "Nigerian Presidency",
+        "type": "Nigerian Senate",
         "status": "Upcoming",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5204/"
+          "https://www.electionguide.org/elections/id/5203/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5204/"
+            "link": "https://www.electionguide.org/elections/id/5203/"
           }
         ]
       },
