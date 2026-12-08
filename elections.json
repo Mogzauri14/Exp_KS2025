@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:23:09Z",
+  "generated_at": "2026-12-08T09:08:19Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -42,7 +42,7 @@
       {
         "date": "2026-11-03",
         "country": "United States",
-        "type": "midterm elections Alabama , Governor , Lieutenant Governor , Secretary of State , Attorney General , ballot measures, and local elections Alaska , Governor and Lieutenant Governor American Samoa , House of Representatives Arizona , Governor, Lieutenant Governor , Secretary of State , and Attorney General Arkansas , Governor , Lieutenant Governor , Secretary of State , and Attorney General California Governor , Lieutenant Governor , Secretary of State , and Attorney General Anaheim , Mayor Chula Vista , Mayor Irvine , Mayor Los Angeles , Mayor (2nd round) Oakland , Mayor Santa Ana , Mayor Colorado , Governor, Lieutenant Governor , Secretary of State , and Attorney General Connecticut , Governor, Lieutenant Governor , Secretary of the State , Attorney General , Comptroller , and Treasurer District of Columbia , Mayor and Attorney General Florida Governor, Lieutenant Governor , and Attorney General St. Petersburg , Mayor (2nd round) Tallahassee , Mayor (2nd round) Georgia , Governor , Lieutenant Governor , Secretary of State , and Attorney General Guam , Governor and Legislature Hawaii , Governor and Lieutenant Governor Idaho , Governor and Lieutenant Governor Illinois , Governor, Lieutenant Governor , Secretary of State , and Attorney General Indiana , Secretary of State Iowa , Governor, Lieutenant Governor , Secretary of State , and Attorney General Kansas , Governor, Lieutenant Governor , Secretary of State , Attorney General , and ballot measure Kentucky Lexington , Mayor Louisville , Mayor Maine , Governor Maryland , Governor, Lieutenant Governor , and Attorney General Massachusetts , Governor, Lieutenant Governor , Secretary of the Commonwealth , and Attorney General Michigan , Governor, Lieutenant Governor , Secretary of State , and Attorney General Minnesota Governor, Lieutenant Governor , Secretary of State , and Attorney General Hennepin County , County Attorney Nebraska , Governor and Lieutenant Governor Nevada Governor , Lieutenant Governor , Secretary of State , and Attorney General Henderson , Mayor (2nd round) North Las Vegas , Mayor (2nd round) Reno , Mayor New Hampshire , Governor New Mexico , Governor, Lieutenant Governor , and Secretary of State New York , Governor, Lieutenant Governor , and Attorney General North Carolina , Raleigh , Mayor Northern Mariana Islands , Governor (1st round), Senate and House of Representatives Ohio , Governor, Lieutenant Governor , Secretary of State , and Attorney General Oklahoma , Governor , Lieutenant Governor , and Attorney General Oregon , Governor Pennsylvania , Governor and Lieutenant Governor Rhode Island , Governor , Lieutenant Governor , and Attorney General South Carolina , Governor, Lieutenant Governor , and Attorney General South Dakota , Governor, Lieutenant Governor , Secretary of State , Attorney General , and ballot measure Tennessee , Governor and county elections Texas Governor , Lieutenant Governor , and Attorney General Corpus Christi , Mayor Laredo , Mayor United States Virgin Islands , Governor and Legislature Vermont , Governor , Lieutenant Governor , and ballot measure Virginia , ballot measures Wisconsin , Governor, Lieutenant Governor , Secretary of State , and Attorney General Wyoming , Governor and local elections",
+        "type": "midterm elections Alabama , Governor , Lieutenant Governor , Secretary of State , Attorney General , ballot measures, and local elections Alaska , Governor and Lieutenant Governor American Samoa , House of Representatives Arizona , Governor, Lieutenant Governor , Secretary of State , and Attorney General Arkansas , Governor , Lieutenant Governor , Secretary of State , and Attorney General California Governor , Lieutenant Governor , Secretary of State , and Attorney General Anaheim , Mayor Chula Vista , Mayor Irvine , Mayor Los Angeles , Mayor (2nd round) Oakland , Mayor Santa Ana , Mayor Colorado , Governor, Lieutenant Governor , Secretary of State , and Attorney General Connecticut , Governor, Lieutenant Governor , Secretary of the State , Attorney General , Comptroller , and Treasurer District of Columbia , Mayor and Attorney General Florida Governor, Lieutenant Governor , and Attorney General St. Petersburg , Mayor (2nd round) Tallahassee , Mayor (2nd round) Georgia , Governor , Lieutenant Governor , Secretary of State , and Attorney General Guam , Governor and Legislature Hawaii , Governor and Lieutenant Governor Idaho , Governor and Lieutenant Governor Illinois , Governor, Lieutenant Governor , Secretary of State , and Attorney General Indiana , Secretary of State Iowa , Governor, Lieutenant Governor , Secretary of State , and Attorney General Kansas , Governor, Lieutenant Governor , Secretary of State , Attorney General , and ballot measure Kentucky Lexington , Mayor Louisville , Mayor Maine , Governor Maryland , Governor, Lieutenant Governor , and Attorney General Massachusetts , Governor, Lieutenant Governor , Secretary of the Commonwealth , and Attorney General Michigan , Governor, Lieutenant Governor , Secretary of State , and Attorney General Minnesota Governor, Lieutenant Governor , Secretary of State , and Attorney General Hennepin County , County Attorney Nebraska , Governor and Lieutenant Governor Nevada Governor , Lieutenant Governor , Secretary of State , and Attorney General Henderson , Mayor (2nd round) North Las Vegas , Mayor (2nd round) Reno , Mayor New Hampshire , Governor New Mexico , Governor, Lieutenant Governor , and Secretary of State New York , Governor, Lieutenant Governor , and Attorney General North Carolina , Raleigh , Mayor Northern Mariana Islands , Governor (1st round), Senate and House of Representatives Ohio , Governor, Lieutenant Governor , Secretary of State , and Attorney General Oklahoma , Governor , Lieutenant Governor , and Attorney General Oregon , Governor Pennsylvania , Governor and Lieutenant Governor Rhode Island , Governor , Lieutenant Governor , and Attorney General South Carolina , Governor, Lieutenant Governor , and Attorney General South Dakota , Governor, Lieutenant Governor , Secretary of State , Attorney General , and ballot measure Tennessee , Governor and county elections Texas Governor , Lieutenant Governor , and Attorney General Corpus Christi , Mayor (1st round) Laredo , Mayor (1st round) United States Virgin Islands , Governor and Legislature Vermont , Governor , Lieutenant Governor , and ballot measure Virginia , ballot measures Wisconsin , Governor, Lieutenant Governor , Secretary of State , and Attorney General Wyoming , Governor and local elections",
         "status": "Held",
         "source_names": [
           "Wikipedia"
@@ -90,24 +90,6 @@
           {
             "name": "Wikipedia",
             "link": "https://en.wikipedia.org/wiki/Elections_in_the_Republic_of_Ireland"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-07",
-        "country": "New Zealand",
-        "type": "New Zealand House of Representatives",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5107/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5107/"
           }
         ]
       },
@@ -203,24 +185,6 @@
       },
       {
         "date": "2026-11-15",
-        "country": "Cape Verde",
-        "type": "Cabo Verdean Presidency",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5093/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5093/"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-15",
         "country": "Moldova",
         "type": "Gagauzia , general election (1st round) Slovenia , local elections [ sl ] Japan , Ehime Prefecture , Governor",
         "status": "Held",
@@ -270,24 +234,6 @@
           {
             "name": "IPU",
             "link": "https://data.ipu.org/parliament/CZ/CZ-UC01/elections/elections"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-20",
-        "country": "Northern Mariana Islands",
-        "type": "Northern Mariana Islands Governor",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5294/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5294/"
           }
         ]
       },
@@ -637,6 +583,24 @@
       },
       {
         "date": "2026-12-06",
+        "country": "Guinea-Bissau",
+        "type": "Bissau-Guinean People's National Assembly",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5200/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5200/"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
         "country": "Northern Cyprus",
         "type": "Northern Cypriot Assembly of the Republic",
         "status": "Held",
@@ -674,7 +638,7 @@
       {
         "date": "2026-12-12",
         "country": "Malaysia",
-        "type": "Sarawak , State Legislative Assembly United States , Louisiana , general elections (2nd round) 14th Senate district , special election Louisiana's 5th congressional district , general election (2nd round) Louisiana's 6th congressional district , general election (2nd round) Shreveport , Mayor (2nd round)",
+        "type": "Sarawak , State Legislative Assembly United States Louisiana , general elections (2nd round) 14th Senate district , special election Louisiana's 5th congressional district , general election (2nd round) Louisiana's 6th congressional district , general election (2nd round) Shreveport , Mayor (2nd round) Texas Corpus Christi , Mayor (2nd round) Laredo , Mayor (2nd round)",
         "status": "Upcoming",
         "source_names": [
           "Wikipedia"
@@ -910,18 +874,18 @@
       {
         "date": "2027-01-16",
         "country": "Nigeria",
-        "type": "Nigerian Senate",
+        "type": "Nigerian House of Representatives",
         "status": "Upcoming",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5203/"
+          "https://www.electionguide.org/elections/id/5202/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5203/"
+            "link": "https://www.electionguide.org/elections/id/5202/"
           }
         ]
       },
