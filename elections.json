@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:43:29Z",
+  "generated_at": "2026-12-10T12:13:26Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -293,24 +293,6 @@
       },
       {
         "date": "2026-11-29",
-        "country": "Spain",
-        "type": "Spanish Congress of Deputies",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5256/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5256/"
-          }
-        ]
-      },
-      {
-        "date": "2026-11-29",
         "country": "Switzerland",
         "type": "Referendum",
         "status": "Held",
@@ -324,6 +306,24 @@
           {
             "name": "ElectionGuide",
             "link": "https://www.electionguide.org/elections/id/5097/"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "country": "Spain",
+        "type": "Spanish Senate",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5255/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5255/"
           }
         ]
       },
@@ -565,19 +565,37 @@
       },
       {
         "date": "2026-12-06",
-        "country": "Guinea-Bissau",
-        "type": "Bissau-Guinean Presidency",
+        "country": "Northern Cyprus",
+        "type": "Northern Cypriot Assembly of the Republic",
         "status": "Held",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5199/"
+          "https://www.electionguide.org/elections/id/5208/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5199/"
+            "link": "https://www.electionguide.org/elections/id/5208/"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "country": "Guinea-Bissau",
+        "type": "Bissau-Guinean People's National Assembly",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5200/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5200/"
           }
         ]
       },
@@ -600,24 +618,6 @@
         ]
       },
       {
-        "date": "2026-12-06",
-        "country": "Northern Cyprus",
-        "type": "Northern Cypriot Assembly of the Republic",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5208/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5208/"
-          }
-        ]
-      },
-      {
         "date": "2026-12-07",
         "country": "Canada",
         "type": "Saint-Hyacinthe—Bagot—Acton : federal by-election Scarborough North : federal by-election Rosemont—La Petite-Patrie : federal by-election Laurier—Sainte-Marie : federal by-election Yorkton—Melville : federal by-election Brantford—Brant South : federal by-election",
@@ -632,6 +632,24 @@
           {
             "name": "Wikipedia",
             "link": "https://en.wikipedia.org/wiki/Elections_in_Canada"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "country": "Fiji",
+        "type": "Referendum",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5258/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5258/"
           }
         ]
       },
