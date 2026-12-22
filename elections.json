@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:17:33Z",
+  "generated_at": "2026-12-22T04:57:00Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -293,26 +293,44 @@
       },
       {
         "date": "2026-11-29",
-        "country": "Spain",
-        "type": "Spanish Congress of Deputies",
+        "country": "Switzerland",
+        "type": "Referendum",
         "status": "Held",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5256/"
+          "https://www.electionguide.org/elections/id/5097/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5256/"
+            "link": "https://www.electionguide.org/elections/id/5097/"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "country": "Spain",
+        "type": "Spanish Senate",
+        "status": "Held",
+        "source_names": [
+          "ElectionGuide"
+        ],
+        "links": [
+          "https://www.electionguide.org/elections/id/5255/"
+        ],
+        "sources": [
+          {
+            "name": "ElectionGuide",
+            "link": "https://www.electionguide.org/elections/id/5255/"
           }
         ]
       },
       {
         "date": "2026-11-29",
         "country": "Moldova",
-        "type": "Gagauzia , general election (2nd round) Ecuador , local elections [ es ]",
+        "type": "Gagauzia , general election (2nd round) Ecuador , local elections [ es ] Kazakhstan, local elections",
         "status": "Held",
         "source_names": [
           "Wikipedia"
@@ -547,19 +565,19 @@
       },
       {
         "date": "2026-12-06",
-        "country": "Northern Cyprus",
-        "type": "Northern Cypriot Assembly of the Republic",
+        "country": "Slovenia",
+        "type": "Referendum",
         "status": "Held",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5208/"
+          "https://www.electionguide.org/elections/id/5333/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5208/"
+            "link": "https://www.electionguide.org/elections/id/5333/"
           }
         ]
       },
@@ -583,19 +601,19 @@
       },
       {
         "date": "2026-12-06",
-        "country": "Slovenia",
-        "type": "Referendum",
+        "country": "Northern Cyprus",
+        "type": "Northern Cypriot Assembly of the Republic",
         "status": "Held",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5333/"
+          "https://www.electionguide.org/elections/id/5208/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5333/"
+            "link": "https://www.electionguide.org/elections/id/5208/"
           }
         ]
       },
@@ -614,24 +632,6 @@
           {
             "name": "Wikipedia",
             "link": "https://en.wikipedia.org/wiki/Elections_in_Canada"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-09",
-        "country": "Fiji",
-        "type": "Referendum",
-        "status": "Held",
-        "source_names": [
-          "ElectionGuide"
-        ],
-        "links": [
-          "https://www.electionguide.org/elections/id/5258/"
-        ],
-        "sources": [
-          {
-            "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5258/"
           }
         ]
       },
@@ -711,7 +711,7 @@
         "date": "2026-12-22",
         "country": "South Sudan",
         "type": "2026 General Election",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "A-WEB"
         ],
@@ -729,7 +729,7 @@
         "date": "2026-12-22",
         "country": "United States",
         "type": "Mississippi , 34th Senate district, special election",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "Wikipedia"
         ],
@@ -856,18 +856,18 @@
       {
         "date": "2027-01-16",
         "country": "Nigeria",
-        "type": "Nigerian Presidency",
+        "type": "Nigerian House of Representatives",
         "status": "Upcoming",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5204/"
+          "https://www.electionguide.org/elections/id/5202/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5204/"
+            "link": "https://www.electionguide.org/elections/id/5202/"
           }
         ]
       },
