@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:57:00Z",
+  "generated_at": "2026-12-23T04:09:08Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -709,24 +709,6 @@
       },
       {
         "date": "2026-12-22",
-        "country": "South Sudan",
-        "type": "2026 General Election",
-        "status": "Held",
-        "source_names": [
-          "A-WEB"
-        ],
-        "links": [
-          "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052"
-        ],
-        "sources": [
-          {
-            "name": "A-WEB",
-            "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-22",
         "country": "United States",
         "type": "Mississippi , 34th Senate district, special election",
         "status": "Held",
@@ -747,7 +729,7 @@
         "date": "2026-12-23",
         "country": "Spain",
         "type": "Congress of Deputies",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "IPU"
         ],
@@ -765,7 +747,7 @@
         "date": "2026-12-23",
         "country": "Spain",
         "type": "Senate",
-        "status": "Upcoming",
+        "status": "Held",
         "source_names": [
           "IPU"
         ],
@@ -856,18 +838,18 @@
       {
         "date": "2027-01-16",
         "country": "Nigeria",
-        "type": "Nigerian House of Representatives",
+        "type": "Nigerian Senate",
         "status": "Upcoming",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5202/"
+          "https://www.electionguide.org/elections/id/5203/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5202/"
+            "link": "https://www.electionguide.org/elections/id/5203/"
           }
         ]
       },
