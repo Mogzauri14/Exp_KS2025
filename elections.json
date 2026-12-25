@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:15:38Z",
+  "generated_at": "2026-12-25T03:57:35Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -838,18 +838,18 @@
       {
         "date": "2027-01-16",
         "country": "Nigeria",
-        "type": "Nigerian Senate",
+        "type": "Nigerian Presidency",
         "status": "Upcoming",
         "source_names": [
           "ElectionGuide"
         ],
         "links": [
-          "https://www.electionguide.org/elections/id/5203/"
+          "https://www.electionguide.org/elections/id/5204/"
         ],
         "sources": [
           {
             "name": "ElectionGuide",
-            "link": "https://www.electionguide.org/elections/id/5203/"
+            "link": "https://www.electionguide.org/elections/id/5204/"
           }
         ]
       },
