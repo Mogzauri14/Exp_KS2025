@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:36:56Z",
+  "generated_at": "2026-12-28T03:59:18Z",
   "current_month": "2026-12",
   "months": {
     "2026-11": [
@@ -512,6 +512,24 @@
         ]
       },
       {
+        "date": "2027-01-16",
+        "country": "Nigeria",
+        "type": "Presidential and National Assembly elections",
+        "status": "Upcoming",
+        "source_names": [
+          "A-WEB"
+        ],
+        "links": [
+          "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052"
+        ],
+        "sources": [
+          {
+            "name": "A-WEB",
+            "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052"
+          }
+        ]
+      },
+      {
         "date": "2027-01-27",
         "country": "Kyrgyzstan",
         "type": "Kyrgyz Presidency",
@@ -526,6 +544,24 @@
           {
             "name": "ElectionGuide",
             "link": "https://www.electionguide.org/elections/id/5205/"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-27",
+        "country": "Kyrgyzstan",
+        "type": "Presidential election",
+        "status": "Upcoming",
+        "source_names": [
+          "A-WEB"
+        ],
+        "links": [
+          "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052"
+        ],
+        "sources": [
+          {
+            "name": "A-WEB",
+            "link": "https://www.aweb.org/eng/bbs/B0000007/list.do?menuNo=300052"
           }
         ]
       }
